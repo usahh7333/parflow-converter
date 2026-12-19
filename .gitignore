@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Secrets and local configuration — never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials*.json
+token*.json
+
+# ParFlow outputs and local data
+ParFlow_Output/
+parflow-output/
+examples/output/
+output/
+outputs/
+logs/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+
+# Packaging
+build/
+dist/
+*.spec.bak
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

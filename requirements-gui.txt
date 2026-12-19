@@ -1,0 +1,4 @@
+-r requirements.txt
+# Optional desktop GUI. PyQt5 is GPL/commercial dual-licensed; review its
+# licence before redistributing a combined GUI build.
+PyQt5>=5.15
